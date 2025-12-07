@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Modern Resume</title>
+    <style>
+        body { font-family: Arial; background-color: #f4f4f4; padding: 20px; }
+        .card { background: white; padding: 20px; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>{{ name }}</h1>
+        <p><strong>Email:</strong> {{ email }} | <strong>Phone:</strong> {{ phone }}</p>
+
+        <h2>Skills</h2>
+        <p>{{ skills|join(', ') }}</p>
+
+        <h2>Experience</h2>
+        <p>{{ experience }}</p>
+
+        <h2>Education</h2>
+        <p>{{ education }}</p>
+    </div>
+</body>
+</html>

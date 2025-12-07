@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Analyzer & Builder</title>
+</head>
+<body>
+    <h1>Resume Analyzer & Builder</h1>
+
+    <h2>Upload Resume for Analysis</h2>
+    <form method="POST" enctype="multipart/form-data">
+        <label>Job Description:</label><br>
+        <textarea name="job_description" rows="6" cols="50"></textarea><br><br>
+        <label>Upload Resume (PDF/DOCX):</label><br>
+        <input type="file" name="resume"><br><br>
+        <button type="submit">Analyze</button>
+    </form>
+
+    <hr>
+
+    <h2>Build a Resume</h2>
+    <form method="POST">
+        <label>Name:</label><br>
+        <input type="text" name="name"><br><br>
+        <label>Email:</label><br>
+        <input type="text" name="email"><br><br>
+        <label>Phone:</label><br>
+        <input type="text" name="phone"><br><br>
+        <label>Skills (comma separated):</label><br>
+        <input type="text" name="skills"><br><br>
+        <label>Experience:</label><br>
+        <textarea name="experience" rows="4" cols="50"></textarea><br><br>
+        <label>Education:</label><br>
+        <input type="text" name="education"><br><br>
+        <label>Choose Template:</label><br>
+        <select name="template">
+            <option value="classic">Classic</option>
+            <option value="modern">Modern</option>
+            <option value="technical">Technical</option>
+        </select><br><br>
+        <button type="submit">Generate Resume</button>
+    </form>
+</body>
+</html>

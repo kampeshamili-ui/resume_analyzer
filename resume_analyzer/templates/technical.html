@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Technical Resume</title>
+    <style>
+        body { font-family: monospace; background-color: #222; color: #eee; padding: 20px; }
+        h1, h2 { color: #00ffcc; }
+    </style>
+</head>
+<body>
+    <h1>{{ name }}</h1>
+    <p>Email: {{ email }} | Phone: {{ phone }}</p>
+
+    <h2>Skills</h2>
+    <pre>{{ skills|join(', ') }}</pre>
+
+    <h2>Experience</h2>
+    <pre>{{ experience }}</pre>
+
+    <h2>Education</h2>
+    <pre>{{ education }}</pre>
+</body>
+</html>
